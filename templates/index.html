@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>E.V.A — Chatbot tư vấn DLU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="/static/style.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="page">
+    <!-- Sidebar -->
+    <aside class="sidebar glass">
+      <div class="brand">
+        <div class="logo">🤖</div>
+        <div class="brand-text">
+          <h1>E.V.A</h1>
+          <p>Trợ lý tuyển sinh Đại học Đà Lạt</p>
+        </div>
+      </div>
+
+      <div class="syscard">
+        <div class="sysrow"><span class="k">Model</span><span id="sys-model" class="v">—</span></div>
+        <div class="sysrow"><span class="k">API</span><span id="sys-api" class="v">—</span></div>
+        <div id="sys-chip" class="chip ok">Đang kết nối…</div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">Gợi ý nhanh</div>
+        <div class="chips">
+          <button class="chip" data-q="điểm chuẩn 2025 ngành CNTT">điểm chuẩn 2025 ngành CNTT</button>
+          <button class="chip" data-q="điểm chuẩn ngành Luật">điểm chuẩn ngành Luật</button>
+          <button class="chip" data-q="phương thức xét tuyển học bạ">phương thức xét tuyển học bạ</button>
+          <button class="chip" data-q="học phí ngành Công nghệ thông tin">học phí ngành CNTT</button>
+          <button class="chip" data-q="hotline">hotline</button>
+          <button class="chip" data-q="website">website</button>
+          <button class="chip" data-q="địa chỉ">địa chỉ</button>
+        </div>
+      </div>
+
+      <div class="note">
+        <p><strong>Lưu ý:</strong> điểm chuẩn/phương thức xét tuyển/học phí có thể thay đổi theo từng năm.
+         Vui lòng kiểm tra thông tin chính xác trên website trường. Còn;
+        hotline/website/địa chỉ/học phí là rule cố định trong server.</p>
+      </div>
+    </aside>
+
+    <!-- Main chat -->
+    <main class="main">
+      <div id="chat" class="chat">
+        <!-- Welcome block -->
+        <div class="msg assistant">
+          <div class="avatar">🤖</div>
+          <div class="bubble">
+            <div class="bubble-inner">
+              <div class="md">
+                <p>Xin chào! Mình là <strong>E.V.A</strong>, trợ lý tuyển sinh DLU.</p>
+                <p>Bạn có thể hỏi: <em>“điểm chuẩn 2025 ngành CNTT”</em>, <em>“phương thức xét tuyển học bạ”</em>,
+                <em>“hotline”</em>, <em>“website”</em>, …</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Composer -->
+      <div class="composer glass">
+        <label class="switch">
+          <input id="streamSwitch" type="checkbox" checked />
+          <span>Stream</span>
+        </label>
+        <div class="inputwrap">
+          <input id="prompt" type="text" placeholder="Hỏi điều gì đó… (vd: 'điểm chuẩn CNTT 2025')" />
+          <button id="sendBtn" class="btn">Gửi</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

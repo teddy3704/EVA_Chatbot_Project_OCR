@@ -1,0 +1,39 @@
+# Thư mục môi trường ảo Python
+venv/
+.venv/
+
+# File biên dịch
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# File tạm và sao lưu
+*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+Thumbs.db
+
+# Thư mục IDE
+.vscode/
+.idea/
+
+# Dữ liệu output hoặc cache
+*.csv
+*.xlsx
+outputs/
+data/
+
+# Windows files
+AppData/
+OneDrive/
+Documents/
+NTUSER.*
+*.lnk
+
+# Các thư mục AI Tools (nếu có)
+.codegpt/
+.lmstudio/
+.continue/
